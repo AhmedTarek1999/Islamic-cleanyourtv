@@ -1,10 +1,12 @@
 # An Arabic Islamic home screen for Android TV
 
+**English** · [العربية](README.ar.md)
+
 A SHARP TV full of ads, turned into a calm Arabic home screen: prayer times, a Quran verse, and the adhan over whatever
 is playing. An AI coding assistant did the work over the home network, step by step, from
 [one prompt](#the-prompt).
 
-<p dir="rtl" align="right">شاشة رئيسية عربية لتلفزيون أندرويد: مواقيت الصلاة، وآية أو حديث، وأذان يوقف الفيديو ثم يكمله، بلا إعلانات. <a href="../sharp/README.md">دليل الاستخدام بالعربية</a></p>
+<p dir="rtl" align="right">شاشة رئيسية عربية لتلفزيون أندرويد: مواقيت الصلاة، وآية أو حديث، وأذان يوقف الفيديو ثم يكمله، بلا إعلانات. <a href="README.ar.md">اقرأ الصفحة بالعربية</a></p>
 
 ![The Arabic home screen: clock and Hijri date, five prayer cards, a verse, days until Ramadan and the app row](../docs/arabic-home/home.jpg)
 
@@ -180,6 +182,8 @@ restart the TV.
 - HDMI devices were not tested, because none was connected.
 - There is no adhan while the TV is off, nor for about a minute and a half after it starts.
 - The Ramadan count is approximate, and depends on the sighting of the moon.
+- The hadiths were compared with a second digital copy, but no scholar has reviewed them. If you find a mistake in any
+  text, please tell us.
 
 ## Where things are
 
