@@ -1,0 +1,48 @@
+name: مشكلة في المواقيت أو الأذان أو الشاشة · Problem with prayer times, the adhan or the screen
+description: وقت غير صحيح، أو أذان لم يعمل، أو شيء لا يظهر كما يجب · A wrong time, a missed adhan, or something that looks wrong
+title: "[مشكلة · Problem] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **هذه الصفحة عامة.** قبل إرفاق صورة، أخفِ اسم شبكة الواي فاي وصورة حسابك، ولا تكتب عنوانك.
+
+        **This page is public.** Before adding a picture, hide your Wi-Fi name and account photo, and do not write your address.
+  - type: dropdown
+    id: part
+    attributes:
+      label: أين المشكلة؟ · Where is the problem?
+      options:
+        - مواقيت الصلاة · Prayer times
+        - الأذان أو الشريط قبله · The adhan, or the strip before it
+        - إيقاف الفيديو أو القناة · Pausing a video or a channel
+        - الشاشة الرئيسية أو شاشة التوقف · The home screen or screensaver
+        - التثبيت أو الاسترجاع · Installing or restoring
+        - شيء آخر · Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: ماذا حدث، وماذا كنت تتوقع؟ · What happened, and what did you expect?
+      description: في مشاكل المواقيت، اكتب الوقت الظاهر والوقت الصحيح ومصدره · For a wrong time, give the time shown, the correct time and where it is from
+    validations:
+      required: true
+  - type: input
+    id: tv
+    attributes:
+      label: طراز التلفزيون وإصدار أندرويد · TV model and Android version
+      placeholder: SHARP 4T-C65DL6EX, Android 11
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: المدينة المختارة في الإعدادات · City chosen in the settings
+      description: لمشاكل المواقيت والأذان فقط · Only for prayer times and the adhan
+  - type: input
+    id: app
+    attributes:
+      label: التطبيق الذي كان يعمل · App that was playing
+      description: لمشاكل إيقاف الفيديو فقط · Only for a video that did not pause
+      placeholder: YouTube

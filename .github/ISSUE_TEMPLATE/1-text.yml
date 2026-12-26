@@ -1,0 +1,32 @@
+name: خطأ في آية أو حديث · Mistake in a verse or hadith
+description: كلمة أو علامة أو مصدر غير صحيح · A wrong word, mark or reference
+title: "[نص · Text] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شكرًا لك. لا نصحّح أي نص من الذاكرة، بل نرجع إلى المصدر ثم ننقله منه، لذلك يهمنا المصدر.
+
+        Thank you. We never correct a text from memory: we check it against a source and copy it from there, so the source matters.
+  - type: input
+    id: which
+    attributes:
+      label: أي نص؟ · Which text?
+      description: اسم السورة ورقم الآية، أو اسم الكتاب ورقم الحديث كما يظهر على الشاشة · The surah and verse, or the book and hadith number, as shown on the screen
+      placeholder: سورة الحشر، الآية ١٨
+    validations:
+      required: true
+  - type: textarea
+    id: mistake
+    attributes:
+      label: ما الخطأ؟ · What is wrong?
+      description: صورة للشاشة تساعد كثيرًا · A photo of the screen helps a lot
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: مصدر النص الصحيح · Source of the correct text
+      description: رابط، أو اسم الكتاب والطبعة والصفحة · A link, or the book, edition and page
+    validations:
+      required: true
