@@ -152,7 +152,7 @@ The home screen and the prayer app from phases 4 and 5 already exist in this rep
 building them again, add this line at the end of the prompt:
 
 ```text
-For phases 4 and 5, start from https://github.com/AhmedTarek1999/cleanyourtv-Sharp (launcher/ and companion/). Adapt launcher/app/src/main/res/values/config.xml to my TV and my apps, and do not run the scripts or the package lists in sharp/, which are for one SHARP model.
+For phases 4 and 5, start from https://github.com/AhmedTarek1999/Islamic-cleanyourtv (launcher/ and companion/). Adapt launcher/app/src/main/res/values/config.xml to my TV and my apps, and do not run the scripts or the package lists in sharp/, which are for one SHARP model.
 ```
 
 ## Installing it yourself
@@ -165,8 +165,8 @@ You need Windows, Python 3, JDK 17 and Android SDK 34
 ([steps in Arabic](../sharp/README.md)). Then, in PowerShell:
 
 ```powershell
-git clone https://github.com/AhmedTarek1999/cleanyourtv-Sharp
-cd cleanyourtv-Sharp
+git clone https://github.com/AhmedTarek1999/Islamic-cleanyourtv
+cd Islamic-cleanyourtv
 py -3 -m venv tools\venv
 tools\venv\Scripts\pip install -r tools\requirements.txt
 .\sharp\install.cmd              # both apps; add -Debloat to switch off the ad packages too

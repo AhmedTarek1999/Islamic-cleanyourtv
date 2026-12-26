@@ -82,8 +82,8 @@ Talk to me in simple Arabic.
 </div>
 
 ```powershell
-git clone https://github.com/AhmedTarek1999/cleanyourtv-Sharp
-cd cleanyourtv-Sharp
+git clone https://github.com/AhmedTarek1999/Islamic-cleanyourtv
+cd Islamic-cleanyourtv
 py -3 -m venv tools\venv
 tools\venv\Scripts\pip install -r tools\requirements.txt
 .\sharp\install.cmd
